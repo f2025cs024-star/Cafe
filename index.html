@@ -1,0 +1,259 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Menu — McCafé, Beef &amp; Wraps</title>
+  <meta name="description" content="Explore freshly brewed McCafé beverages, 100% Halal beef burgers, and signature toasted wraps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Minimal utility bar ===== -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>100% Halal Certified · Freshly Prepared to Order</span>
+      <span class="hide-sm">Free Delivery on orders above <strong>Rs. 1,500</strong> · Hotline: <strong>111-244-622</strong></span>
+    </div>
+  </div>
+
+  <!-- ===== Clean Professional Header ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#menu" class="brand" data-section="all" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-copy">
+          <span class="brand-name">Mc<strong>Menu</strong></span>
+          <span class="brand-sub">McCafé · Beef · Wraps</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary menu sections">
+        <button class="nav-link active" data-section="mccafe">McCafé</button>
+        <button class="nav-link" data-section="beef">Beef</button>
+        <button class="nav-link" data-section="wraps">Wraps</button>
+        <button class="nav-link" data-section="all">All Menu</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle dark mode">🌙</button>
+        <button class="cart-pill" id="cartBtn" aria-label="Open cart">
+          <span class="cart-icon">🛒</span>
+          <span class="cart-label hide-sm" id="cartHeaderTotal">Rs. 0</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Breadcrumb ===== -->
+  <div class="container breadcrumb" aria-label="Breadcrumb">
+    <a href="#menu" data-section="all">Home</a>
+    <span>/</span>
+    <a href="#menu" data-section="all">Full Menu</a>
+    <span>/</span>
+    <strong id="crumbSection">McCafé</strong>
+  </div>
+
+  <!-- ===== Dynamic Section Hero ===== -->
+  <section class="container">
+    <div class="hero theme-mccafe" id="hero">
+      <div class="hero-text">
+        <span class="eyebrow" id="heroEyebrow">McCafé® Signature</span>
+        <h1 id="heroTitle">Freshly brewed.<br/>Perfectly yours.</h1>
+        <p id="heroDesc">Handcrafted espresso, chilled iced lattes, creamy frappés, and warm bakery treats prepared to order.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <button class="btn btn-glass" id="dealBtn">Add Featured Deal</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img id="heroImg" src="images/iced-latte.jpg" alt="Featured menu item" />
+        </div>
+        <div class="deal-badge" id="heroBadge">
+          <span>Combo Deal</span>
+          <strong>Rs. 677</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Main Menu Layout ===== -->
+  <main class="container menu-layout" id="menu">
+
+    <!-- Focused Sidebar (Only Useful Sections) -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <p class="sidebar-label">Menu Categories</p>
+        <ul class="section-list" id="sectionList">
+          <li>
+            <button class="sec-btn active" data-section="mccafe">
+              <span class="sec-left"><span class="sec-dot"></span>McCafé</span>
+              <span class="sec-count" data-count="mccafe">0</span>
+            </button>
+          </li>
+          <li>
+            <button class="sec-btn" data-section="beef">
+              <span class="sec-left"><span class="sec-dot"></span>Beef</span>
+              <span class="sec-count" data-count="beef">0</span>
+            </button>
+          </li>
+          <li>
+            <button class="sec-btn" data-section="wraps">
+              <span class="sec-left"><span class="sec-dot"></span>Wraps</span>
+              <span class="sec-count" data-count="wraps">0</span>
+            </button>
+          </li>
+          <li class="divider"></li>
+          <li>
+            <button class="sec-btn" data-section="all">
+              <span class="sec-left"><span class="sec-dot"></span>All Menu</span>
+              <span class="sec-count" data-count="all">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <h4>Delivery Standards</h4>
+        <ul>
+          <li><strong>Free Delivery</strong> over Rs. 1,500</li>
+          <li><strong>30–40 min</strong> estimated arrival</li>
+          <li><strong>100% Halal</strong> fresh beef &amp; poultry</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Products Panel -->
+    <section class="products-area">
+      <div class="products-head">
+        <div>
+          <h2 id="sectionHeading">McCafé</h2>
+          <p class="muted" id="sectionSub">Handcrafted espresso, iced beverages, and warm bakery treats.</p>
+        </div>
+        <div class="controls">
+          <div class="search-box">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input type="search" id="search" placeholder="Search items…" aria-label="Search menu items" />
+          </div>
+          <select id="sort" aria-label="Sort products">
+            <option value="default">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips" id="chips"></div>
+
+      <div class="grid" id="grid"></div>
+      <div class="empty hidden" id="empty">
+        <p>No matching menu items found.</p>
+        <button class="btn btn-outline-dark" id="resetFilters">Reset Filters</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Clean Professional Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span class="brand-copy">
+            <span class="brand-name">Mc<strong>Menu</strong></span>
+            <span class="brand-sub">McCafé · Beef · Wraps</span>
+          </span>
+        </div>
+        <p class="footer-note">Quality ingredients, freshly brewed coffee, 100% Halal flame-seared beef, and signature toasted wraps.</p>
+      </div>
+      <div>
+        <h4>Menu Sections</h4>
+        <button class="footer-link" data-section="mccafe">McCafé</button>
+        <button class="footer-link" data-section="beef">Beef Burgers</button>
+        <button class="footer-link" data-section="wraps">Signature Wraps</button>
+        <button class="footer-link" data-section="all">Full Menu</button>
+      </div>
+      <div>
+        <h4>Order Information</h4>
+        <p class="footer-meta">Delivery Hotline: 111-244-622</p>
+        <p class="footer-meta">Free Delivery: Orders above Rs. 1,500</p>
+        <p class="footer-meta">Standard Delivery Fee: Rs. 150</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> McMenu Demo · Crafted for web presentation</span>
+      <span>Prices in PKR (Rs.) · Inclusive of applicable taxes</span>
+    </div>
+  </footer>
+
+  <!-- ===== Product Customizer Modal ===== -->
+  <div class="overlay hidden" id="modalOverlay">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-img"><img id="mImg" alt="" /></div>
+      <div class="modal-body">
+        <span class="modal-section-pill" id="mSection">McCafé</span>
+        <h3 id="mTitle"></h3>
+        <p class="muted" id="mDesc"></p>
+        <p class="kcal" id="mKcal"></p>
+
+        <div class="option-group" id="variantGroup">
+          <label id="variantLabel">Size</label>
+          <div class="seg" id="variantButtons"></div>
+        </div>
+
+        <div class="option-group" id="extraGroup">
+          <label id="extraLabel">Extras</label>
+          <div id="extraChecks"></div>
+        </div>
+
+        <div class="modal-foot">
+          <div class="qty">
+            <button id="qMinus" aria-label="Decrease quantity">−</button>
+            <span id="qVal">1</span>
+            <button id="qPlus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-red" id="mAdd">Add to Order · Rs. <span id="mPrice">0</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Slide-out Cart Drawer ===== -->
+  <div class="overlay hidden" id="cartOverlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Your Order">
+    <div class="drawer-head">
+      <div>
+        <h3>Your Order</h3>
+        <p class="drawer-sub" id="drawerSub">0 items</p>
+      </div>
+      <button class="close static" id="drawerClose" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="free-bar" id="freeBar">
+      <div class="free-text" id="freeText">Add Rs. 1,500 more for free delivery</div>
+      <div class="progress"><div class="progress-fill" id="freeProgress"></div></div>
+    </div>
+
+    <div class="drawer-items" id="cartItems"></div>
+
+    <div class="drawer-foot">
+      <div class="row"><span>Subtotal</span><span id="subTotal">Rs. 0</span></div>
+      <div class="row"><span>Delivery</span><span id="delivery">Rs. 0</span></div>
+      <div class="row total"><span>Total</span><span id="grandTotal">Rs. 0</span></div>
+      <button class="btn btn-primary full" id="checkout">Place Order</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
