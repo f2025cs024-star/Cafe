@@ -88,41 +88,41 @@ const SECTIONS = {
 // ===== Menu Products =====
 const PRODUCTS = [
   // --- McCafé: Hot Coffee ---
-  { id: 1,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 450, kcal: 10,  img: "americano.jpg",     tag: "",           desc: "Rich double-shot espresso topped with hot water for a smooth, bold finish." },
-  { id: 2,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 550, kcal: 120, img: "cappuccino.jpg",    tag: "Bestseller", desc: "Fresh espresso balanced with steamed milk and velvety micro-foam." },
-  { id: 3,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 560, kcal: 150, img: "hot-latte.jpg",     tag: "",           desc: "Double espresso blended with silky steamed milk." },
-  { id: 4,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 590, kcal: 110, img: "cappuccino.jpg",    tag: "",           desc: "Bold ristretto shots finished with thin micro-foamed milk." },
-  { id: 5,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 620, kcal: 260, img: "hot-latte.jpg",     tag: "",           desc: "Espresso, steamed milk, and rich dark chocolate sauce." },
-  { id: 6,  section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 694, kcal: 310, img: "hot-chocolate.jpg", tag: "",           desc: "Velvety hot chocolate finished with whipped cream and cocoa." },
+  { id: 1,  name: "Americano",             section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 450, kcal: 10,  img: "americano.jpg",     tag: "",           desc: "Rich double-shot espresso topped with hot water for a smooth, bold finish." },
+  { id: 2,  name: "Cappuccino",            section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 550, kcal: 120, img: "cappuccino.jpg",    tag: "Bestseller", desc: "Fresh espresso balanced with steamed milk and velvety micro-foam." },
+  { id: 3,  name: "Hot Latte",             section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 560, kcal: 150, img: "hot-latte.jpg",     tag: "",           desc: "Double espresso blended with silky steamed milk." },
+  { id: 4,  name: "Flat White",            section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 590, kcal: 110, img: "cappuccino.jpg",    tag: "",           desc: "Bold ristretto shots finished with thin micro-foamed milk." },
+  { id: 5,  name: "Hot Mocha",             section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 620, kcal: 260, img: "hot-latte.jpg",     tag: "",           desc: "Espresso, steamed milk, and rich dark chocolate sauce." },
+  { id: 6,  name: "Hot Chocolate",         section: "mccafe", cat: "hot",    catLabel: "Hot Coffee", price: 694, kcal: 310, img: "hot-chocolate.jpg", tag: "",           desc: "Velvety hot chocolate finished with whipped cream and cocoa." },
 
   // --- McCafé: Iced Drinks ---
-  { id: 7,  section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 480, kcal: 10,  img: "iced-latte.jpg",    tag: "",           desc: "Freshly pulled espresso poured over crystal ice and chilled water." },
-  { id: 8,  section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 650, kcal: 220, img: "iced-latte.jpg",    tag: "Bestseller", desc: "Chilled milk, rich espresso, and golden caramel syrup over ice." },
-  { id: 9,  section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 650, kcal: 210, img: "iced-latte.jpg",    tag: "",           desc: "Roasted hazelnut syrup, espresso, and chilled milk over ice." },
-  { id: 11, section: "mccafe", cat: "iced",   catLabel: "Iced Tea",   price: 420, kcal: 120, img: "iced-tea.jpg",      tag: "New",        desc: "Crisp brewed black tea infused with natural ripe peach flavour." },
+  { id: 7,  name: "Iced Americano",        section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 480, kcal: 10,  img: "iced-latte.jpg",    tag: "",           desc: "Freshly pulled espresso poured over crystal ice and chilled water." },
+  { id: 8,  name: "Caramel Iced Latte",    section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 650, kcal: 220, img: "iced-latte.jpg",    tag: "Bestseller", desc: "Chilled milk, rich espresso, and golden caramel syrup over ice." },
+  { id: 9,  name: "Hazelnut Iced Latte",   section: "mccafe", cat: "iced",   catLabel: "Iced Drink", price: 650, kcal: 210, img: "iced-latte.jpg",    tag: "",           desc: "Roasted hazelnut syrup, espresso, and chilled milk over ice." },
+  { id: 11, name: "Peach Iced Tea",        section: "mccafe", cat: "iced",   catLabel: "Iced Tea",   price: 420, kcal: 120, img: "iced-tea.jpg",      tag: "New",        desc: "Crisp brewed black tea infused with natural ripe peach flavour." },
 
   // --- McCafé: Frappés ---
-  { id: 13, section: "mccafe", cat: "frappe", catLabel: "Frappé",     price: 720, kcal: 420, img: "frappe.jpg",        tag: "",           desc: "Blended dark chocolate, chilled milk, and ice topped with whipped cream." },
-  { id: 15, section: "mccafe", cat: "frappe", catLabel: "Frappé",     price: 790, kcal: 480, img: "frappe.jpg",        tag: "New",        desc: "Creamy cookies-and-cream frappé blended with crunchy cookie pieces." },
+  { id: 13, name: "Chocolate Frappé",      section: "mccafe", cat: "frappe", catLabel: "Frappé",     price: 720, kcal: 420, img: "frappe.jpg",        tag: "",           desc: "Blended dark chocolate, chilled milk, and ice topped with whipped cream." },
+  { id: 15, name: "Oreo® Frappé",          section: "mccafe", cat: "frappe", catLabel: "Frappé",     price: 790, kcal: 480, img: "frappe.jpg",        tag: "New",        desc: "Creamy cookies-and-cream frappé blended with crunchy cookie pieces." },
 
   // --- McCafé: Bakery ---
-  { id: 17, section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 548, kcal: 430, img: "muffin.jpg",        tag: "",           desc: "Soft golden bakery muffin loaded with rich chocolate chips." },
-  { id: 19, section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 450, kcal: 300, img: "croissant.jpg",     tag: "",           desc: "Flaky, buttery French-style croissant baked fresh every morning." },
-  { id: 20, section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 690, kcal: 380, img: "lava-cake.jpg",     tag: "Bestseller", desc: "Warm chocolate sponge cake with a molten dark chocolate centre." },
+  { id: 17, name: "Chocolate Chip Muffin", section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 548, kcal: 430, img: "muffin.jpg",        tag: "",           desc: "Soft golden bakery muffin loaded with rich chocolate chips." },
+  { id: 19, name: "Butter Croissant",      section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 450, kcal: 300, img: "croissant.jpg",     tag: "",           desc: "Flaky, buttery French-style croissant baked fresh every morning." },
+  { id: 20, name: "Chocolate Lava Cake",   section: "mccafe", cat: "bakery", catLabel: "Bakery",     price: 690, kcal: 380, img: "lava-cake.jpg",     tag: "Bestseller", desc: "Warm chocolate sponge cake with a molten dark chocolate centre." },
 
   // --- Beef Burgers ---
-  { id: 21, section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 950,  kcal: 550, img: "big-mac.jpg",         tag: "Bestseller", desc: "Two 100% Halal seared beef patties, signature Big Mac® sauce, lettuce, cheddar cheese, pickles, and onions on a sesame bun." },
-  { id: 22, section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1020, kcal: 540, img: "quarter-pounder.jpg", tag: "Bestseller", desc: "Quarter pound of juicy 100% Halal beef topped with two slices of melted cheddar, slivered onions, and tangy pickles." },
-  { id: 23, section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1090, kcal: 610, img: "quarter-pounder.jpg", tag: "New",        desc: "Thick flame-seared beef patty layered with melted cheese, fresh tomato, crisp lettuce, and creamy herb mayo." },
-  { id: 24, section: "beef",   cat: "classic",   catLabel: "Classic Beef",   price: 760,  kcal: 450, img: "big-mac.jpg",         tag: "",           desc: "Two seasoned beef patties stacked with double cheddar cheese, pickles, onions, ketchup, and mustard." },
-  { id: 25, section: "beef",   cat: "classic",   catLabel: "Classic Beef",   price: 540,  kcal: 300, img: "quarter-pounder.jpg", tag: "",           desc: "Our timeless 100% Halal beef patty with melted cheddar cheese, pickles, onions, and tangy ketchup." },
-  { id: 26, section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1180, kcal: 690, img: "big-mac.jpg",         tag: "Spicy",      desc: "Double seared beef patties with jalapeños, spicy smoky sauce, melted cheddar, and crispy onions." },
+  { id: 21, name: "Big Mac®",              section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 950,  kcal: 550, img: "big-mac.jpg",         tag: "Bestseller", desc: "Two 100% Halal seared beef patties, signature Big Mac® sauce, lettuce, cheddar cheese, pickles, and onions on a sesame bun." },
+  { id: 22, name: "Quarter Pounder®",      section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1020, kcal: 540, img: "quarter-pounder.jpg", tag: "Bestseller", desc: "Quarter pound of juicy 100% Halal beef topped with two slices of melted cheddar, slivered onions, and tangy pickles." },
+  { id: 23, name: "McRoyale™",             section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1090, kcal: 610, img: "quarter-pounder.jpg", tag: "New",        desc: "Thick flame-seared beef patty layered with melted cheese, fresh tomato, crisp lettuce, and creamy herb mayo." },
+  { id: 24, name: "Double Cheeseburger",   section: "beef",   cat: "classic",   catLabel: "Classic Beef",   price: 760,  kcal: 450, img: "big-mac.jpg",         tag: "",           desc: "Two seasoned beef patties stacked with double cheddar cheese, pickles, onions, ketchup, and mustard." },
+  { id: 25, name: "Classic Cheeseburger",  section: "beef",   cat: "classic",   catLabel: "Classic Beef",   price: 540,  kcal: 300, img: "quarter-pounder.jpg", tag: "",           desc: "Our timeless 100% Halal beef patty with melted cheddar cheese, pickles, onions, and tangy ketchup." },
+  { id: 26, name: "Spicy Double Beef",     section: "beef",   cat: "signature", catLabel: "Signature Beef", price: 1180, kcal: 690, img: "big-mac.jpg",         tag: "Spicy",      desc: "Double seared beef patties with jalapeños, spicy smoky sauce, melted cheddar, and crispy onions." },
 
   // --- Wraps ---
-  { id: 27, section: "wraps",  cat: "chicken-wrap", catLabel: "Chicken Wrap", price: 690, kcal: 460, img: "spicy-wrap.jpg", tag: "Spicy",      desc: "Crispy spiced chicken tender wrapped in a toasted flour tortilla with shredded lettuce, tomatoes, and fiery mayo." },
-  { id: 28, section: "wraps",  cat: "chicken-wrap", catLabel: "Chicken Wrap", price: 680, kcal: 390, img: "spicy-wrap.jpg", tag: "",           desc: "Tender flame-grilled chicken strips with crisp garden lettuce, fresh tomatoes, and creamy garlic dressing." },
-  { id: 29, section: "wraps",  cat: "beef-wrap",    catLabel: "Beef Wrap",    price: 780, kcal: 510, img: "beef-wrap.jpg",  tag: "Bestseller", desc: "Juicy seared Halal beef strips, melted cheddar, crisp lettuce, and smoky BBQ sauce in a warm toasted tortilla." },
-  { id: 30, section: "wraps",  cat: "beef-wrap",    catLabel: "Beef Wrap",    price: 820, kcal: 530, img: "beef-wrap.jpg",  tag: "New",        desc: "Flame-seared beef, pepper-jack cheese, jalapeños, sautéed onions, and chipotle crema wrapped and toasted." },
+  { id: 27, name: "Spicy McWrap®",         section: "wraps",  cat: "chicken-wrap", catLabel: "Chicken Wrap", price: 690, kcal: 460, img: "spicy-wrap.jpg", tag: "Spicy",      desc: "Crispy spiced chicken tender wrapped in a toasted flour tortilla with shredded lettuce, tomatoes, and fiery mayo." },
+  { id: 28, name: "Grilled Chicken Wrap",  section: "wraps",  cat: "chicken-wrap", catLabel: "Chicken Wrap", price: 680, kcal: 390, img: "spicy-wrap.jpg", tag: "",           desc: "Tender flame-grilled chicken strips with crisp garden lettuce, fresh tomatoes, and creamy garlic dressing." },
+  { id: 29, name: "Smoky BBQ Beef Wrap",   section: "wraps",  cat: "beef-wrap",    catLabel: "Beef Wrap",    price: 780, kcal: 510, img: "beef-wrap.jpg",  tag: "Bestseller", desc: "Juicy seared Halal beef strips, melted cheddar, crisp lettuce, and smoky BBQ sauce in a warm toasted tortilla." },
+  { id: 30, name: "Chipotle Beef Wrap",    section: "wraps",  cat: "beef-wrap",    catLabel: "Beef Wrap",    price: 820, kcal: 530, img: "beef-wrap.jpg",  tag: "New",        desc: "Flame-seared beef, pepper-jack cheese, jalapeños, sautéed onions, and chipotle crema wrapped and toasted." },
 ];
 
 // ===== Customizer Options by Product Type =====
