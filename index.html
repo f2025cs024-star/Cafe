@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Full Menu — McCafé, Beef &amp; Wraps</title>
   <meta name="description" content="Explore freshly brewed McCafé beverages, 100% Halal beef burgers, and signature toasted wraps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,8 +45,15 @@
           <span class="cart-label hide-sm" id="cartHeaderTotal">Rs. 0</span>
           <span class="cart-count" id="cartCount">0</span>
         </button>
-        <button class="icon-btn burger" id="burger" aria-label="Toggle navigation">☰</button>
       </div>
+    </div>
+
+    <!-- Mobile quick-switch bar (always 1-tap reachable while scrolling) -->
+    <div class="mobile-tabs" aria-label="Quick menu categories">
+      <button class="m-tab active" data-section="mccafe">McCafé</button>
+      <button class="m-tab" data-section="beef">Beef</button>
+      <button class="m-tab" data-section="wraps">Wraps</button>
+      <button class="m-tab" data-section="all">All Menu</button>
     </div>
   </header>
 
@@ -251,6 +258,15 @@
       <button class="btn btn-primary full" id="checkout">Place Order</button>
     </div>
   </aside>
+
+  <!-- ===== Mobile floating cart bar ===== -->
+  <button class="mobile-cart-bar hidden" id="mobileCartBar" aria-label="View your order">
+    <span class="mcb-left">
+      <span class="mcb-count" id="mcbCount">0</span>
+      <span>View Order</span>
+    </span>
+    <span class="mcb-total" id="mcbTotal">Rs. 0</span>
+  </button>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

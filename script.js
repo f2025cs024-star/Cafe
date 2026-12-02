@@ -227,8 +227,13 @@ function setSection(sec, scroll = false) {
   activeChip = "all";
   const cfg = SECTIONS[sec];
 
-  // Update header nav & sidebar active states
+  // Update header nav, mobile tabs & sidebar active states
   $$(".nav-link").forEach((el) => el.classList.toggle("active", el.dataset.section === sec));
+  $$(".m-tab").forEach((el) => {
+    const isAct = el.dataset.section === sec;
+    el.classList.toggle("active", isAct);
+    if (isAct) el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  });
   $$(".sec-btn").forEach((el) => el.classList.toggle("active", el.dataset.section === sec));
 
   // Update breadcrumb & headings
@@ -248,7 +253,7 @@ function setSection(sec, scroll = false) {
   $("#heroBadge strong").textContent = cfg.dealBadge;
 
   // Close mobile nav if open
-  $("#nav").classList.remove("open");
+  if ($("#nav")) $("#nav").classList.remove("open");
 
   renderChips();
   renderGrid();
@@ -372,12 +377,14 @@ function openModal(id) {
 
   updateModalPrice();
   $("#modalOverlay").classList.remove("hidden");
-  document.body.style.overflow = "hidden";
+  document.body.classList.add("scroll-locked");
 }
 
 function closeModal() {
   $("#modalOverlay").classList.add("hidden");
-  document.body.style.overflow = "";
+  if (!$("#drawer").classList.contains("open")) {
+    document.body.classList.remove("scroll-locked");
+  }
 }
 
 function getModalSelection() {
@@ -440,6 +447,14 @@ function renderCart() {
   $("#cartHeaderTotal").textContent = rs(sub);
   $("#drawerSub").textContent = `${count} ${count === 1 ? "item" : "items"}`;
 
+  // Floating mobile cart bar
+  const mcb = $("#mobileCartBar");
+  if (mcb) {
+    mcb.classList.toggle("hidden", count === 0);
+    $("#mcbCount").textContent = count;
+    $("#mcbTotal").textContent = rs(sub + del);
+  }
+
   // Free delivery progress
   const pct = Math.min(100, Math.round((sub / FREE_DELIVERY_AT) * 100));
   $("#freeProgress").style.width = `${pct}%`;
@@ -497,14 +512,28 @@ $("#cartItems").addEventListener("click", (e) => {
 function openCart() {
   $("#drawer").classList.add("open");
   $("#cartOverlay").classList.remove("hidden");
+  document.body.classList.add("scroll-locked");
 }
 function closeCart() {
   $("#drawer").classList.remove("open");
   $("#cartOverlay").classList.add("hidden");
+  if ($("#modalOverlay").classList.contains("hidden")) {
+    document.body.classList.remove("scroll-locked");
+  }
 }
 $("#cartBtn").onclick = openCart;
+if ($("#mobileCartBar")) $("#mobileCartBar").onclick = openCart;
 $("#drawerClose").onclick = closeCart;
 $("#cartOverlay").onclick = closeCart;
+
+// Touch swipe-right to close cart drawer
+let touchStartX = 0;
+$("#drawer").addEventListener("touchstart", (e) => {
+  touchStartX = e.touches[0].clientX;
+}, { passive: true });
+$("#drawer").addEventListener("touchend", (e) => {
+  if (e.changedTouches[0].clientX - touchStartX > 70) closeCart();
+}, { passive: true });
 
 $("#checkout").onclick = () => {
   if (!cart.length) return toast("Your order is empty");
@@ -521,7 +550,9 @@ document.addEventListener("click", (e) => {
   const secTarget = e.target.closest("[data-section]");
   if (secTarget) {
     e.preventDefault();
-    const shouldScroll = secTarget.classList.contains("footer-link");
+    const shouldScroll =
+      secTarget.classList.contains("footer-link") ||
+      (secTarget.classList.contains("m-tab") && window.scrollY > 240);
     setSection(secTarget.dataset.section, shouldScroll);
   }
 });
@@ -601,7 +632,7 @@ $("#dealBtn").onclick = () => {
   toast(cfg.dealMsg);
 };
 
-$("#burger").onclick = () => $("#nav").classList.toggle("open");
+// Theme toggle
 
 const themeBtn = $("#themeToggle");
 function applyTheme(dark) {
